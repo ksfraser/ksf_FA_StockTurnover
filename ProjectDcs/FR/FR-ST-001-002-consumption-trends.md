@@ -45,3 +45,8 @@ else: 'stable'
 - [ ] Correctly identifies decreasing consumption
 - [ ] Correctly identifies stable consumption
 - [ ] Handles insufficient data gracefully
+
+## Relationships
+
+**Use Cases:** `ksf_FA_StockTurnover/ProjectDcs/UC/UC-ST-001-track-turnover.md`
+**Tests:** UAT-ST-001, UT-ST-001-001-002

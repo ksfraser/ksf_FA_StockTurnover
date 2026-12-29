@@ -44,3 +44,8 @@ Where:
 - [ ] DOI calculated for all active stock items
 - [ ] DOI reflects actual consumption patterns
 - [ ] Stock items with no movements handled gracefully
+
+## Relationships
+
+**Use Cases:** `ksf_FA_StockTurnover/ProjectDcs/UC/UC-ST-001-track-turnover.md`
+**Tests:** UAT-ST-001, UT-ST-001-001-001

@@ -1,5 +1,7 @@
 # UC-ST-001: Track Stock Turnover
 
+@BABOK Related: UC-ST-001, BR-ST-001, FR-ST-001-001, FR-ST-001-002
+
 ## Version
 1.0.0
 
@@ -45,3 +47,10 @@ Nightly cron job
 
 ### Related FR
 FR-ST-001-001
+
+## Relationships
+
+**Parent:** `ksf_FA_StockTurnover/ProjectDcs/BR/BR-ST-001-stock-turnover.md`
+**Children:** _none_
+**Requirements covered:** BR-ST-001, FR-ST-001-001, FR-ST-001-002
+**Tests:** UAT-ST-001, UT-ST-001-001-001, UT-ST-001-001-002

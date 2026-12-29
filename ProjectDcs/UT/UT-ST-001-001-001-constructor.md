@@ -1,5 +1,7 @@
 # UT-ST-001-001-001: TurnoverMetricsDTO Constructor
 
+@BABOK Related: UT-ST-001-001-001, UC-ST-001, BR-ST-001, FR-ST-001-001
+
 ## Version
 1.0.0
 
@@ -39,3 +41,9 @@ All properties accessible via getters with correct values.
 
 ### Related FR
 FR-ST-001-001
+
+## Relationships
+
+**Parent:** `ksf_FA_StockTurnover/ProjectDcs/UC/UC-ST-001-track-turnover.md`
+**Requirements covered:** BR-ST-001, FR-ST-001-001
+**Tests:** _none_

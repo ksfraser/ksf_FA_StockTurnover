@@ -57,3 +57,8 @@ Without turnover tracking:
 | `nightly_recalc` | Receives | Cron trigger |
 | `stock_turnover_data` | Broadcasts | Metrics cache |
 | `stock_reservation_insufficient` | Receives | Shortfall data |
+
+## Relationships
+
+**Use Cases:** `ksf_FA_StockTurnover/ProjectDcs/UC/UC-ST-001-track-turnover.md`
+**Tests:** UAT-ST-001, UT-ST-001-001-001, UT-ST-001-001-002
